@@ -6,7 +6,8 @@
   "description": "موقع مياه الواحة — متجر مياه ثابت",
   "scripts": {
     "start": "serve . -l $PORT",
-    "dev": "serve . -l 12001"
+    "dev": "serve . -l 12001",
+    "prestart": "python3 build_site_meta.py"
   },
   "dependencies": {
     "serve": "^14.2.4"

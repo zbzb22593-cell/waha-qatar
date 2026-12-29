@@ -3,7 +3,7 @@ services:
     name: myah-alwaha
     runtime: static
     staticPublishPath: .
-    buildCommand: ""
+    buildCommand: "python3 build_site_meta.py"
     headers:
       - path: /*
         name: X-Frame-Options
