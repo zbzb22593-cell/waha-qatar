@@ -1,0 +1,14 @@
+{
+  "name": "myah-alwaha",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "موقع مياه الواحة — متجر مياه ثابت",
+  "scripts": {
+    "start": "serve . -l $PORT",
+    "dev": "serve . -l 12001"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}

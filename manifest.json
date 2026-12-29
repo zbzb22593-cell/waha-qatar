@@ -1,0 +1,17 @@
+{
+  "name": "مياه الواحة",
+  "short_name": "مياه الواحة",
+  "description": "مياه شرب معبأة وتوصيل داخل الدوحة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F6FCFE",
+  "theme_color": "#0E7C86",
+  "categories": ["food", "shopping"],
+  "icons": [
+    { "src": "/assets/favicon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/assets/logo-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

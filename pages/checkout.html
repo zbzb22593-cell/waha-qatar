@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تأكيد الطلب | مياه الواحة</title>
+  <meta name="description" content="أدخل بيانات التوصيل وحدد موقعك واختر طريقة الدفع. نحسب المسافة والوقت من مستودعنا إلى عنوانك.">
+  <meta name="author" content="مياه الواحة">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0E7C86">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="/assets/favicon-180.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preload" href="/assets/fonts/Tajawal-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/Tajawal-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="مياه الواحة">
+  <meta property="og:title" content="تأكيد الطلب | مياه الواحة">
+  <meta property="og:description" content="أدخل بيانات التوصيل وحدد موقعك واختر طريقة الدفع. نحسب المسافة والوقت من مستودعنا إلى عنوانك.">
+  <meta property="og:image" content="/assets/og-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="مياه الواحة — مياه شرب معبأة وتوصيل داخل الدوحة">
+  <meta property="og:locale" content="ar_QA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="تأكيد الطلب | مياه الواحة">
+  <meta name="twitter:description" content="أدخل بيانات التوصيل وحدد موقعك واختر طريقة الدفع. نحسب المسافة والوقت من مستودعنا إلى عنوانك.">
+  <meta name="twitter:image" content="/assets/og-share.jpg">
+  <meta name="twitter:image:alt" content="مياه الواحة — مياه شرب معبأة وتوصيل داخل الدوحة">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
+<noscript><div class="container"><div class="form-note" style="margin-top:12px">لتجربة أفضل، فعّل JavaScript. يمكنك أيضًا الطلب عبر واتساب على <a href="https://wa.me/97444887666">+974 4488 7666</a>.</div></div></noscript>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/index.html" aria-label="مياه الواحة — الصفحة الرئيسية">
+      <img src="/assets/logo.png" alt="مياه الواحة" width="1200" height="360">
+    </a>
+    <nav class="nav" id="mainNav" aria-label="التنقل الرئيسي">
+      <a href="/index.html">الرئيسية</a>
+      <a href="/index.html#products">المنتجات</a>
+      <a href="/pages/delivery.html">التوصيل</a>
+      <a href="/pages/about.html">من نحن</a>
+      <a href="/pages/faq.html">الأسئلة الشائعة</a>
+      <a href="/pages/contact.html">اتصل بنا</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="https://wa.me/97444887666" data-biz-whatsapp>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1z"/></svg>
+        <span>+974 4488 7666</span>
+      </a>
+      <button class="cart-btn" type="button" data-cart-open aria-label="فتح سلة المشتريات">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+        <span class="cart-label">السلة</span>
+        <span class="cart-badge" data-cart-count>0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mainNav">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header><main id="main">
+<section class="page-hero"><div class="container"><span class="eyebrow">إتمام الطلب</span><h1>تأكيد الطلب</h1><p>أدخل بيانات التوصيل، حدد موقعك، واختر طريقة الدفع. سنحسب المسافة والوقت قبل التأكيد.</p></div></section>
+<section class="section"><div class="container"><div class="checkout-grid">
+  <div class="form-card">
+    <div class="form-note" style="margin-bottom:16px">مسجّل الدخول: <strong id="checkoutEmail"></strong></div>
+    <form id="checkoutForm" novalidate>
+      <div class="form-row">
+        <div class="field"><label for="nameInput">الاسم <span class="req">*</span></label><input class="input" id="nameInput" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="phoneInput">رقم الهاتف <span class="req">*</span></label><input class="input" id="phoneInput" name="phone" type="tel" inputmode="tel" placeholder="33333333" autocomplete="tel" required><p class="hint">رقم قطري: 8 أرقام يبدأ بـ 3 أو 5 أو 6 أو 7.</p></div>
+      </div>
+      <div class="field"><label for="addressInput">عنوان المنزل <span class="req">*</span></label><textarea class="textarea" id="addressInput" name="address" placeholder="المنطقة، الشارع، رقم المبنى، علامة مميزة..." autocomplete="street-address" required></textarea></div>
+      <div class="map-box"><div id="map"></div></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px"><button class="btn btn-outline btn-sm" id="useLocationBtn" type="button">تحديد موقعي الحالي</button><span class="hint" id="geocodeHint">يمكنك تحريك الدبوس لتحديد موقعك بدقة.</span></div>
+      <div class="estimate" id="estimateBox"><h3>تقدير التوصيل</h3><p class="estimate-note">أدخل عنوانك أو حدد موقعك على الخريطة لحساب المسافة والوقت.</p></div>
+      <div class="field"><label for="notesInput">ملاحظات (اختياري)</label><textarea class="textarea" id="notesInput" name="notes" maxlength="500" placeholder="تعليمات الوصول أو أي ملاحظة..."></textarea><p class="hint">لا تضع معلومات حساسة في الملاحظات.</p></div>
+      <div class="field"><label>طريقة الدفع <span class="req">*</span></label><div class="radio-grid" id="paymentMethods"></div></div>
+      <label class="checkbox" style="margin:6px 0 14px"><input type="checkbox" id="consentInput" required> أوافق على <a href="/pages/terms.html">الشروط والأحكام</a> و<a href="/pages/privacy.html">سياسة الخصوصية</a>.</label>
+      <p class="error-text" id="checkoutError"></p>
+      <button class="btn btn-primary btn-block" id="submitOrderBtn" type="submit">تأكيد الطلب</button>
+      <p class="hint center" style="margin-top:10px">الدفع عند الاستلام. لن نطلب بيانات بطاقة عبر الموقع.</p>
+    </form>
+  </div>
+  <aside class="summary-card">
+    <h2>ملخص الطلب</h2>
+    <div class="summary-items" id="summaryItems"></div>
+    <div class="summary-row"><span>المجموع الفرعي</span><strong id="summarySubtotal">0.00 ر.ق</strong></div>
+    <div class="summary-row"><span>التوصيل</span><strong id="summaryDelivery">مجاني</strong></div>
+    <div class="summary-row total"><span>الإجمالي</span><span id="summaryTotal">0.00 ر.ق</span></div>
+    <p class="hint">الأسعار بالريال القطري. التوصيل مجاني داخل الدوحة.</p>
+    <p class="hint">بإتمام الطلب، تُحفظ بيانات الطلب في حسابك. راجع <a href="/pages/privacy.html">سياسة الخصوصية</a>.</p>
+  </aside>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/logo-white.png" alt="مياه الواحة" width="1200" height="360">
+        <p>مياه شرب معبأة بعناية، توصيل داخل الدوحة، ودفع عند الاستلام. نلتزم بالوضوح في الأسعار وسهولة الطلب.</p>
+        <div class="pay-badges"><span class="pay-badge">نقدًا</span><span class="pay-badge">نقاط البيع</span><span class="pay-badge">تحويل بنكي</span></div>
+      </div>
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <a href="/index.html">الرئيسية</a>
+        <a href="/index.html#products">المنتجات</a>
+        <a href="/pages/about.html">من نحن</a>
+        <a href="/pages/faq.html">الأسئلة الشائعة</a>
+        <a href="/pages/contact.html">اتصل بنا</a>
+      </div>
+      <div class="footer-col">
+        <h4>السياسات</h4>
+        <a href="/pages/privacy.html">سياسة الخصوصية</a>
+        <a href="/pages/terms.html">الشروط والأحكام</a>
+        <a href="/pages/returns.html">الاسترجاع والاسترداد</a>
+        <a href="/pages/delivery.html">سياسة التوصيل</a>
+        <a href="/pages/newsletter.html">النشرة الإخبارية</a>
+        <a href="#" data-consent-open>إعدادات الكوكيز</a>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>تواصل معنا</h4>
+        <p data-biz-address>المنطقة الصناعية الجديدة، الدوحة، قطر (ص.ب: 90731)</p>
+        <a href="https://wa.me/97444887666" data-biz-whatsapp>واتساب</a>
+        <a href="mailto:info@myahalwaha.qa" data-biz-email>info@myahalwaha.qa</a>
+        <p data-biz-hours>السبت – الخميس: 8:00 صباحًا – 8:00 مساءً · الجمعة: 2:00 مساءً – 8:00 مساءً</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> مياه الواحة. جميع الحقوق محفوظة.</span>
+      <span>صُنع بعناية في قطر · <a href="/pages/privacy.html">الخصوصية</a> · <a href="/pages/terms.html">الشروط</a></span>
+    </div>
+  </div>
+</footer><script type="module" src="/js/site.js"></script><script type="module" src="/js/cart.js"></script><script type="module" src="/js/consent.js"></script><script type="module" src="/js/account-menu.js"></script><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script type="module" src="/js/checkout.js"></script></body></html>
