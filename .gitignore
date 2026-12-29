@@ -4,3 +4,7 @@ node_modules/
 downloads/
 .DS_Store
 *.log
+
+# Python
+__pycache__/
+*.pyc

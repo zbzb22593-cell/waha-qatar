@@ -2,3 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /pages/checkout.html
 Disallow: /pages/order-success.html
+Disallow: /pages/account.html
+Disallow: /pages/auth.html
+Disallow: /dashboard-manager/
+Disallow: /dashboard-orders/

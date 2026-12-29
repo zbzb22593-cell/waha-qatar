@@ -51,12 +51,12 @@ function errorMessage(error) {
     'auth/invalid-email': 'صيغة البريد غير صحيحة.',
     'auth/invalid-action-code': 'رابط الدعوة غير صالح أو مستخدم. اطلب من المدير دعوة جديدة.',
     'auth/expired-action-code': 'انتهت صلاحية رابط الدعوة. اطلب دعوة جديدة.',
-    'auth/unauthorized-continue-uri': 'رابط الدعوة غير مصرّح به في Firebase. أضف نطاق الموقع إلى Authorized domains.',
-    'auth/unauthorized-domain': 'هذا النطاق غير مصرّح به في Firebase.',
+    'auth/unauthorized-continue-uri': 'رابط الدعوة غير صالح لهذا العنوان.',
+    'auth/unauthorized-domain': 'تسجيل الدخول غير متاح من هذا العنوان.',
     'auth/popup-blocked': 'المتصفح منع نافذة Google. اسمح بالنوافذ المنبثقة.',
-    'auth/operation-not-allowed': 'طريقة الدخول غير مفعّلة في Firebase. فعّل Google ورابط البريد.',
+    'auth/operation-not-allowed': 'طريقة الدخول غير متاحة حاليًا. تواصل مع مسؤول النظام.',
     'auth/network-request-failed': 'تعذر الاتصال بالشبكة.',
-    'PERMISSION_DENIED': 'لا توجد صلاحية. تأكد من نشر قواعد Firebase ومن أن الدعوة مطابقة لبريدك.'
+    'PERMISSION_DENIED': 'لا توجد صلاحية لهذا الطلب. تأكد من أن الدعوة مطابقة لبريدك أو تواصل مع مسؤول النظام.'
   };
   return map[code] || 'تعذر إكمال العملية. حاول مرة أخرى.';
 }
@@ -103,7 +103,7 @@ function showDashboard() {
       renderOrders();
     }, (error) => {
       console.error(error);
-      ordersEl.innerHTML = '<p class="dash-empty">تعذر تحميل الطلبات. تأكد من صلاحيات Firebase.</p>';
+      ordersEl.innerHTML = '<p class="dash-empty">تعذر تحميل الطلبات. تحقق من الاتصال ثم أعد المحاولة.</p>';
     });
   }
 }

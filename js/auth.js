@@ -61,12 +61,12 @@ function errorMessage(error) {
   const map = {
     'auth/invalid-email': 'صيغة البريد غير صحيحة.',
     'auth/missing-email': 'يرجى كتابة البريد الإلكتروني.',
-    'auth/operation-not-allowed': 'طريقة تسجيل الدخول غير مفعّلة في Firebase. فعّل Google والبريد/كلمة المرور ورابط البريد من لوحة Firebase.',
-    'auth/unauthorized-domain': 'هذا النطاق غير مصرّح به في Firebase. أضف النطاق في Authentication ← Settings ← Authorized domains.',
-    'auth/unauthorized-continue-uri': 'رابط العودة غير مصرّح به في Firebase. أضف نطاق الموقع في Authentication ← Settings ← Authorized domains.',
-    'auth/invalid-api-key': 'مفتاح Firebase API غير صالح. استبدله من إعدادات المشروع.',
-    'auth/api-key-not-valid': 'مفتاح Firebase API غير صالح. استبدله من إعدادات المشروع.',
-    'auth/configuration-not-found': 'إعدادات Firebase غير مكتملة. تحقق من js/firebase-config.js.',
+    'auth/operation-not-allowed': 'طريقة تسجيل الدخول غير متاحة حاليًا. استخدم البريد الإلكتروني أو تواصل معنا.',
+    'auth/unauthorized-domain': 'تسجيل الدخول غير متاح من هذا العنوان. افتح الموقع من رابطه الرسمي.',
+    'auth/unauthorized-continue-uri': 'تعذر إكمال تسجيل الدخول من هذا الرابط. ابدأ من الصفحة الرئيسية.',
+    'auth/invalid-api-key': 'تعذر الاتصال بخدمة الحساب. حاول لاحقًا أو تواصل معنا.',
+    'auth/api-key-not-valid': 'تعذر الاتصال بخدمة الحساب. حاول لاحقًا أو تواصل معنا.',
+    'auth/configuration-not-found': 'خدمة الحساب غير متاحة مؤقتًا. حاول لاحقًا أو تواصل معنا.',
     'auth/popup-blocked': 'المتصفح منع نافذة Google. اسمح بالنوافذ المنبثقة ثم حاول مرة أخرى.',
     'auth/popup-closed-by-user': 'تم إغلاق نافذة Google قبل إكمال تسجيل الدخول.',
     'auth/invalid-action-code': 'رابط التأكيد غير صالح أو تم استخدامه. اطلب رابطًا جديدًا.',
@@ -80,6 +80,7 @@ function errorMessage(error) {
     'auth/network-request-failed': 'تعذر الاتصال بالشبكة. تحقق من الإنترنت وحاول مرة أخرى.',
     'auth/too-many-requests': 'محاولات كثيرة. انتظر قليلًا ثم حاول مرة أخرى.'
   };
+  if (code) console.warn('auth error:', code);
   return map[code] || 'تعذر إكمال العملية. حاول مرة أخرى.';
 }
 

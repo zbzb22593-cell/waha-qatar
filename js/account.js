@@ -87,7 +87,7 @@ function loadOrders(uid) {
     console.error(error);
     loadingEl?.classList.add('hidden');
     ordersEmpty.classList.remove('hidden');
-    ordersEmpty.textContent = 'تعذر تحميل الطلبات. تحقق من الاتصال أو قواعد Firebase.';
+    ordersEmpty.textContent = 'تعذر تحميل الطلبات. تحقق من اتصالك بالإنترنت ثم أعد المحاولة.';
   });
 }
 

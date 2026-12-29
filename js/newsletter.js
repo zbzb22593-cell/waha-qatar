@@ -30,11 +30,7 @@ if (form) {
       toast('تم تسجيل بريدك في النشرة بنجاح. شكرًا لك!', 'ok');
     } catch (err) {
       console.error(err);
-      if (err?.code === 'PERMISSION_DENIED') {
-        showError('تعذر الاشتراك الآن. تأكد من نشر قواعد Firebase أو تواصل معنا.');
-      } else {
-        showError('تعذر الاشتراك الآن. حاول مرة أخرى أو تواصل معنا.');
-      }
+      showError('تعذر الاشتراك الآن. حاول مرة أخرى أو تواصل معنا.');
     } finally {
       setBusy(button, false);
     }

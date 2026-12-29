@@ -52,11 +52,11 @@ function errorMessage(error) {
     'auth/too-many-requests': 'محاولات كثيرة. انتظر ثم حاول مرة أخرى.',
     'auth/network-request-failed': 'تعذر الاتصال بالشبكة.',
     'auth/requires-recent-login': 'لأمان الحساب، سجّل الخروج ثم الدخول وأعد المحاولة.',
-    'auth/operation-not-allowed': 'تسجيل البريد/كلمة المرور غير مفعّل في Firebase. فعّله من Authentication.',
-    'auth/unauthorized-continue-uri': 'رابط الدعوة غير مصرّح به. أضف نطاق الموقع إلى Authorized domains.',
-    'auth/unauthorized-domain': 'النطاق غير مصرّح به في Firebase.',
+    'auth/operation-not-allowed': 'تسجيل الدخول بالبريد غير مفعّل. تواصل مع مسؤول النظام.',
+    'auth/unauthorized-continue-uri': 'رابط الدعوة غير صالح لهذا العنوان.',
+    'auth/unauthorized-domain': 'تسجيل الدخول غير متاح من هذا العنوان.',
     'auth/email-already-in-use': 'البريد مستخدم مسبقًا.',
-    'PERMISSION_DENIED': 'صلاحيات Firebase لا تسمح بهذه العملية. انشر قواعد قاعدة البيانات المحدثة.'
+    'PERMISSION_DENIED': 'لا توجد صلاحية لهذه العملية. تواصل مع مسؤول النظام.'
   };
   return map[code] || 'تعذر إكمال العملية. حاول مرة أخرى.';
 }
@@ -109,7 +109,7 @@ async function checkAdmin(user) {
   } catch (error) {
     console.error(error);
     showLogin();
-    status(loginStatus, 'تعذر التحقق من صلاحيات المدير. تأكد من نشر قواعد Firebase ثم أعد المحاولة.', 'err');
+    status(loginStatus, 'تعذر التحقق من صلاحيات المدير. أعد المحاولة أو تواصل مع مسؤول النظام.', 'err');
   }
 }
 
@@ -134,7 +134,7 @@ function bindData() {
 }
 
 function inviteLinkFor(id, email) {
-  return `${window.location.origin}/dashboardorder/?invite=${encodeURIComponent(id)}&email=${encodeURIComponent(email || '')}`;
+  return `${window.location.origin}/dashboard-orders/?invite=${encodeURIComponent(id)}&email=${encodeURIComponent(email || '')}`;
 }
 
 function renderAgents() {

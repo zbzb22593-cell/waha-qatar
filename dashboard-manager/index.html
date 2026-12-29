@@ -26,10 +26,10 @@
     <div class="dash-container">
       <section class="dash-card dash-login" id="adminLogin">
         <h1>لوحة تحكم المدير</h1>
-        <p>سجّل بالبريد الإلكتروني وكلمة المرور الخاصة بالمدير. لا توجد بيانات دخول ثابتة في الملفات؛ الحساب يُضاف من Firebase Authentication.</p>
+        <p>سجّل بالبريد الإلكتروني وكلمة المرور الخاصة بحساب المدير.</p>
         <div id="adminLoginStatus" class="auth-status" hidden></div>
         <form id="adminLoginForm" novalidate>
-          <div class="field"><label for="adminEmail">البريد الإلكتروني</label><input class="input" id="adminEmail" type="email" inputmode="email" autocomplete="username" placeholder="admin@example.com" required></div>
+          <div class="field"><label for="adminEmail">البريد الإلكتروني</label><input class="input" id="adminEmail" type="email" inputmode="email" autocomplete="username" placeholder="name@email.com" required></div>
           <div class="field"><label for="adminPassword">كلمة المرور</label><input class="input" id="adminPassword" type="password" autocomplete="current-password" required></div>
           <button class="btn btn-primary btn-block" type="submit">تسجيل الدخول</button>
         </form>
@@ -63,7 +63,7 @@
             <p>أدخل بريد المندوب. سيصله رابط دعوة على بريده؛ بعد فتحه والموافقة يصبح لديه صلاحية مندوب.</p>
             <div id="inviteStatus" class="auth-status" hidden></div>
             <form id="inviteForm" novalidate>
-              <div class="field"><label for="inviteEmail">بريد المندوب</label><input class="input" id="inviteEmail" type="email" inputmode="email" placeholder="agent@example.com" required></div>
+              <div class="field"><label for="inviteEmail">بريد المندوب</label><input class="input" id="inviteEmail" type="email" inputmode="email" placeholder="agent@email.com" required></div>
               <button class="btn btn-primary btn-block" type="submit">إضافة وإرسال رابط الدعوة</button>
             </form>
             <div id="inviteLinkBox" class="dash-link-box hidden">
@@ -76,7 +76,7 @@
 
           <div class="dash-card">
             <h2>كلمة مرور المدير</h2>
-            <p>يمكنك تغيير كلمة المرور بعد تسجيل الدخول. إذا طلبت Firebase إعادة تسجيل الدخول، استخدم رابط إعادة التعيين.</p>
+            <p>يمكنك تغيير كلمة المرور بعد تسجيل الدخول. وإذا طُلب منك إعادة تسجيل الدخول، استخدم رابط إعادة التعيين.</p>
             <div id="passwordStatus" class="auth-status" hidden></div>
             <form id="passwordForm" novalidate>
               <div class="field"><label for="newPassword">كلمة المرور الجديدة</label><input class="input" id="newPassword" type="password" autocomplete="new-password" placeholder="6 أحرف على الأقل" required></div>

@@ -268,7 +268,7 @@ async function handleSubmit(event) {
   } catch (error) {
     console.error(error);
     if (error?.code === 'PERMISSION_DENIED') {
-      showError('تعذر حفظ الطلب. تأكد من نشر قواعد Firebase (orders).');
+      showError('تعذر حفظ الطلب الآن. حاول مرة أخرى أو تواصل معنا عبر واتساب.');
     } else {
       showError('تعذر حفظ الطلب الآن. حاول مرة أخرى أو تواصل معنا.');
     }
@@ -295,5 +295,5 @@ try {
   });
 } catch (error) {
   console.error(error);
-  showError('تعذر تهيئة تسجيل الدخول. تحقق من إعدادات Firebase والنطاقات المصرّح بها.');
+  showError('تعذر تجهيز صفحة إتمام الطلب. أعد تحميل الصفحة أو تواصل معنا.');
 }

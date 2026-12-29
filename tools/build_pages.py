@@ -189,7 +189,7 @@ HOME = f'''
   <div class="container">
     <div class="section-head"><span class="eyebrow">منتجاتنا</span><h2>اختر الحجم المناسب ليومك</h2><p>عبوات مختلفة للمنزل والمكتب والضيافة. الأسعار بالريال القطري، والتوصيل مجاني داخل الدوحة.</p></div>
     <div class="product-grid" id="productGrid">{''.join(product_card(p) for p in PRODUCTS)}</div>
-    <p class="muted center" style="font-size:.82rem;margin-top:18px">الصور توضيحية، وقد يختلف شكل العبوة قليلًا. جميع الأسعار بالريال القطري.</p>
+    <p class="muted center" style="font-size:.82rem;margin-top:18px">الصور لأغراض العرض، وقد يختلف شكل العبوة قليلًا. جميع الأسعار بالريال القطري.</p>
   </div>
 </section>
 <section class="section section-sm" style="background:#fff;border-block:1px solid var(--line)">
@@ -387,7 +387,7 @@ TERMS = '''
 <h2 id="account">3. الحساب</h2>
 <p>نستخدم Google أو البريد الإلكتروني مع كلمة مرور أو رابط تأكيد. أنت مسؤول عن الحفاظ على أمان بريدك وحسابك. أنت مسؤول عن الحفاظ على أمان بريدك وعدم مشاركة حسابك. أبلغنا فورًا عن أي استخدام غير مصرح به.</p>
 <h2 id="products">4. المنتجات والأسعار</h2>
-<ul><li>نبيع عبوات مياه شرب بأحجام مختلفة. الصور توضيحية وقد يختلف شكل العبوة قليلًا.</li><li>الأسعار بالريال القطري وتشمل ما هو معلن في صفحة المنتج. التوصيل مجاني داخل الدوحة ما لم يُذكر خلاف ذلك.</li><li>قد تتغير الأسعار أو تتوفر المنتجات قبل تأكيد الطلب. سيظهر السعر النهائي قبل التأكيد.</li></ul>
+<ul><li>نبيع عبوات مياه شرب بأحجام مختلفة. الصور لأغراض العرض وقد يختلف شكل العبوة قليلًا.</li><li>الأسعار بالريال القطري وتشمل ما هو معلن في صفحة المنتج. التوصيل مجاني داخل الدوحة ما لم يُذكر خلاف ذلك.</li><li>قد تتغير الأسعار أو تتوفر المنتجات قبل تأكيد الطلب. سيظهر السعر النهائي قبل التأكيد.</li></ul>
 <h2 id="orders">5. الطلبات</h2>
 <p>الطلب يصبح مؤكدًا بعد إتمام النموذج وحفظه بنجاح وظهور رقم الطلب. نحتفظ بحق رفض أو إلغاء أي طلب لأسباب مشروعة، مثل عدم توفر المنتج أو عنوان غير صحيح أو اشتباه في الاحتيال، مع إبلاغك.</p>
 <h2 id="payment">6. الدفع</h2>
@@ -455,7 +455,7 @@ NEWSLETTER = '''
 <h2>اشترك في النشرة</h2>
 <p class="muted" style="font-size:.9rem">رسائل قليلة ومفيدة، ولا نشارك بريدك مع أي طرف للتسويق.</p>
 <div class="form-row">
-<div class="field" style="margin:0"><label for="newsletterEmail">البريد الإلكتروني</label><input class="input" id="newsletterEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" required></div>
+<div class="field" style="margin:0"><label for="newsletterEmail">البريد الإلكتروني</label><input class="input" id="newsletterEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="name@email.com" required></div>
 <button class="btn btn-primary" type="submit">اشترك</button>
 </div>
 <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -510,7 +510,7 @@ AUTH = '''
     <form id="passwordForm" novalidate>
       <div class="field">
         <label for="loginEmail">البريد الإلكتروني</label>
-        <input class="input" id="loginEmail" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" required>
+        <input class="input" id="loginEmail" type="email" inputmode="email" autocomplete="email" placeholder="name@email.com" required>
       </div>
       <div class="field">
         <label for="authPassword">كلمة المرور</label>
@@ -529,7 +529,7 @@ AUTH = '''
     <form id="emailForm" novalidate>
       <div class="field">
         <label for="emailInput">البريد الإلكتروني</label>
-        <input class="input" id="emailInput" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" required>
+        <input class="input" id="emailInput" type="email" inputmode="email" autocomplete="email" placeholder="name@email.com" required>
         <p class="error-text" id="emailError"></p>
       </div>
       <button class="btn btn-outline btn-block" type="submit">إرسال رابط الدخول</button>
@@ -538,7 +538,7 @@ AUTH = '''
     <div id="emailLinkBox" class="hidden">
       <div class="auth-status">افتح الرابط من نفس الجهاز. إذا لم يعمل، أدخل البريد الذي أرسلنا إليه الرابط.</div>
       <form id="linkEmailForm" novalidate>
-        <div class="field"><label for="linkEmail">البريد الإلكتروني</label><input class="input" id="linkEmail" type="email" placeholder="name@example.com" required><p class="error-text" id="linkEmailError"></p></div>
+        <div class="field"><label for="linkEmail">البريد الإلكتروني</label><input class="input" id="linkEmail" type="email" placeholder="name@email.com" required><p class="error-text" id="linkEmailError"></p></div>
         <button class="btn btn-primary btn-block" type="submit">تأكيد الدخول</button>
       </form>
     </div>
